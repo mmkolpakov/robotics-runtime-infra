@@ -2,7 +2,7 @@
 ARG COORDINATOR_IMAGE
 # Publisher image is the existing repository COSIGN_IMAGE lock.
 # hadolint ignore=DL3026
-FROM cgr.dev/chainguard/cosign:latest@sha256:051861c8b45247c755acfb8ff05bb6741c8cedf2e67d1101faebbf98ec9b9fe0 AS cosign
+FROM cgr.dev/chainguard/cosign:latest@sha256:456e33cee809bdf61642b2b9360429ddb5751f1a38e90b74544fd5b0693fdc0d AS cosign
 FROM ${COORDINATOR_IMAGE}
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 USER 0:0
