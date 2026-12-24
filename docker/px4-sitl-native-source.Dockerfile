@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.14
 ARG PX4_DEPS_IMAGE
 FROM ros:jazzy-ros-base@sha256:31daab66eef9139933379fb67159449944f4e2dcf2e22c2d12cc715f29873e0f AS ca-source
-FROM ubuntu:24.04@sha256:4fbb8e6a8395de5a7550b33509421a2bafbc0aab6c06ba2cef9ebffbc7092d90 AS native-source-inputs
+FROM ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09 AS native-source-inputs
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 ARG UBUNTU_SNAPSHOT
 ENV DEBIAN_FRONTEND=noninteractive PYTHONDONTWRITEBYTECODE=1
