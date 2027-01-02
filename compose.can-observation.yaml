@@ -5,7 +5,7 @@ services:
 
   can-observation-client:
     # yamllint disable-line rule:line-length
-    image: busybox:1.37.0-musl@sha256:222ad6d973c0d198014546a65cd02c5fdedcc172123c5b4c2bf0af636550bd94
+    image: busybox:1.37.0-musl@sha256:ab3c17bffe320906cb217e1ef8d840a2c188a4a133b53216f6f10acb6360981d
     profiles: [can-observation]
     init: true
     stdin_open: true
